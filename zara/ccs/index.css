@@ -1,0 +1,101 @@
+/*Variables de color para asignar colores mas rapidos*/
+:root{
+    --primario: #5D866C;
+    --secundario: #E6D8C3;
+    --fondo: #F5F5F0;
+    --texto: #071B2B;
+}
+
+/* sector universañ*/
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family:"Nunito", sans-serif; 
+}
+
+/* SELECCIONADOR DE TIPO- SLECCION LAS ETIQUETAS HTML*/
+body{
+    background-color: var(--fondo);
+    color: var(--texto);
+    line-height: 1.6;
+}
+
+nav{
+    background-color: #9BA685;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px var(--secundario);
+    margin-bottom: 30px;
+
+}
+
+/* slector de clase: seleccion elemtos html en grupo*/
+header{
+    display: flex;
+    justify-content: center;
+    color: var(--primario);
+    box-sizing: border-box;
+    box-shadow: 0 6px 20px var(--primario);
+
+}
+.nav-enlace{
+    color: var(--texto);
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 400;
+    padding: 8px 16px;
+    font-size: 20px;
+
+}
+
+.nav-enlace:hover{
+    color: var(--secundario);
+}
+
+.contenedor-principal{
+    display: flex ;
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.parrafo{
+    background-color: var(--primario);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px var(--secundario);
+    min-height: 400px;
+    border-top: 5px solid var(--texto);
+}
+
+
+.contenedor-aside {
+    background-color: var(--primario);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px var(--secundario);
+    text-align: center;
+}
+
+.contenedor-aside img {
+    width: 400px;
+    border-radius: 10px;
+    margin-top: 15px;
+    color: var(--secundario);
+}
+
+footer{
+    margin-top: 40px;
+    padding: 30px;
+    background: linear-gradient(180deg, var(--fondo), var(--primario), var(--secundario));
+    color: var(--texto);
+    text-align: center;
+    border-radius: 12px;
+
+}
+
+/*selector de id*/
